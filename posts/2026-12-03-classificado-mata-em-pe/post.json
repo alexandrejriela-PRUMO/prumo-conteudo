@@ -1,0 +1,14 @@
+{
+  "pilar": "Ativos ambientais",
+  "formato": "unico",
+  "arte": "personalizada: classificado de jornal, gerada por arte.py nesta pasta",
+  "slides": [
+    {
+      "tipo": "unico",
+      "selo": "ATIVOS AMBIENTAIS",
+      "titulo": "ARRENDA-SE\nMata nativa em pé.\nVENDE-SE\nCotas de Reserva Ambiental.",
+      "sub": "Não é piada. É compensação de Reserva Legal."
+    }
+  ],
+  "legenda": "ARRENDA-SE: mata nativa em pé, para compensar Reserva Legal.\n\nParece classificado de pegadinha, mas é negócio previsto em lei. Quem tinha Reserva Legal abaixo do mínimo em 22/07/2008 pode compensar o déficit em outro imóvel, no mesmo bioma, entre outras exigências (Lei 12.651/2012, art. 66, §§ 5º e 6º).\n\nCaminho 1: servidão ambiental. O dono da mata excedente institui a servidão e arrenda a área para quem tem déficit. Pode ser paga, temporária (mínimo de 15 anos) ou perpétua, e não vale sobre APP nem sobre a Reserva Legal mínima (Lei 6.938/1981, arts. 9º-A e 9º-B). Na compensação, ela é averbada na matrícula de todos os imóveis envolvidos.\n\nCaminho 2: Cota de Reserva Ambiental. Cada cota corresponde a 1 hectare de vegetação nativa e pode ser vendida (Lei 12.651/2012, arts. 44, 46 e 48).\n\nQuem acha a área, confere o bioma e monta o contrato é o consultor. No Prumo Hub, o CAR de cada cliente fica na central da propriedade, e o módulo de Ativos Ambientais organiza servidão, CRA, PSA e carbono.\n\nTeste em hub.prumo.site\n\n#servidaoambiental #reservalegal #cotadereservaambiental #codigoflorestal #consultoriaambiental"
+}
