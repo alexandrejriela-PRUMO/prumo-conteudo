@@ -1,0 +1,69 @@
+{
+  "pilar": "Comercial e financeiro",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "COMERCIAL E FINANCEIRO",
+      "titulo": "Cobrar só no fim\né financiar o cliente.",
+      "destaque": [
+        "financiar",
+        "o",
+        "cliente"
+      ],
+      "sub": "A licença leva meses. O caixa do escritório não pode esperar o órgão."
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "O serviço anda\nno ritmo do órgão",
+      "destaque": [
+        "ritmo",
+        "do",
+        "órgão"
+      ],
+      "texto": "Protocolo hoje, exigência daqui a uns meses, vistoria quando der. Se o contrato diz \"paga quando a licença sair\", você toca o processo inteiro sem ver dinheiro."
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "Enquanto isso,\na conta chega",
+      "destaque": [
+        "a",
+        "conta",
+        "chega"
+      ],
+      "texto": "Salário da equipe, combustível da vistoria, às vezes até a taxa do órgão adiantada. O escritório banca tudo. Se o processo trava ou o cliente desiste, ninguém paga o que já foi feito."
+    },
+    {
+      "tipo": "texto",
+      "num": 3,
+      "titulo": "Divida o valor pelas\netapas do serviço",
+      "destaque": [
+        "etapas"
+      ],
+      "texto": "Uma parte na assinatura, outra no protocolo, o restante na entrega. Cada etapa concluída vira uma parcela. O cliente vê o serviço andar e você não fica no prejuízo se o órgão demorar."
+    },
+    {
+      "tipo": "texto",
+      "num": 4,
+      "titulo": "Contrato assinado antes de ir a campo",
+      "destaque": [
+        "antes",
+        "de",
+        "ir",
+        "a",
+        "campo"
+      ],
+      "texto": "Escopo, valor e o que fica de fora, por escrito. Exigência nova do órgão é serviço extra? Taxa é por conta de quem? Combinado no papel evita discussão na hora de cobrar."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "No Prumo Hub, orçamento, contrato e cobrança andam juntos.",
+      "texto": "Monte o orçamento, gere o contrato e acompanhe no Painel Financeiro o que entrou e o que falta.",
+      "botao": "Conheça o Prumo Hub",
+      "site": "hub.prumo.site"
+    }
+  ],
+  "legenda": "Licença ambiental não sai na semana que vem. Tem protocolo, exigência, vistoria, mais exigência. E muita consultoria ainda cobra assim: \"paga quando a licença sair\".\n\nNa prática, o escritório banca o processo inteiro. Salário da equipe, combustível da vistoria, às vezes até a taxa do órgão adiantada. Se o processo trava, o dinheiro trava junto. Se o cliente desiste no meio, o trabalho feito fica sem pagamento.\n\nDuas mudanças simples ajudam:\n– dividir o valor pelas etapas do serviço (assinatura, protocolo, entrega), para que cada etapa concluída vire uma parcela;\n– fechar tudo em contrato antes de ir a campo: escopo, valor, o que é serviço extra e quem paga as taxas.\n\nNo Prumo Hub, você monta o orçamento, gera o contrato e acompanha no Painel Financeiro o que entrou e o que está em aberto. Sabe quem cobrar sem abrir planilha.\n\nTeste em hub.prumo.site\n\n#consultoriaambiental #engenhariaflorestal #licenciamentoambiental #gestãodeconsultoria #consultoriarural"
+}
