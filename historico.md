@@ -9,3 +9,4 @@ Uma linha por post, mais recente no fim. Ler antes de escolher o tema do próxim
 | 2026-11-26 | Imagem única | Risco e monitoramento | Prazo de 20 dias para defesa do auto de infração (Lei 9.605/1998, art. 71, I) | https://www.instagram.com/p/DgOYgnJFzY6/ |
 | 2026-11-28 | Reels | Comercial e financeiro | Serviço entregue, pagamento esquecido (CRM, orçamento → contrato, cobrança) — linha incluída depois, conferida no Instagram | https://www.instagram.com/reel/DgThgD3hOND/ |
 | 2026-12-01 | Carrossel (6) | Comercial e financeiro | Cobrar só no fim é financiar o cliente (cobrança por etapa e contrato antes do campo) | https://www.instagram.com/p/Dgd5C4UjbEh/ |
+| 2026-12-03 | Imagem única | Ativos ambientais | Classificado "ARRENDA-SE / VENDE-SE": servidão ambiental e CRA para compensar Reserva Legal (Lei 6.938/1981, arts. 9º-A e 9º-B; Lei 12.651/2012, arts. 44, 46, 48 e 66) | https://www.instagram.com/p/DgfzPCcDVof/ |
