@@ -1,0 +1,58 @@
+{
+  "tema": "Qual é o KML certo da fazenda? Mapa e georreferenciamento num lugar só",
+  "pilar": "Geotecnologia",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "linhas": [
+        "Qual é o KML",
+        "certo da fazenda?"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "legenda": [
+        "Onde está o mapa",
+        "da fazenda hoje?"
+      ],
+      "itens": [
+        "No pendrive do técnico que saiu",
+        "No e-mail de 2022: “CAR_final_v3”",
+        "Três arquivos, três áreas diferentes"
+      ],
+      "dur": 170
+    },
+    {
+      "tipo": "modulo",
+      "modulo": "mapa",
+      "legenda": [
+        "Um mapa só, com",
+        "todas as camadas."
+      ],
+      "caminho": "Central da propriedade › Mapa interativo",
+      "titulo": "Mapa Interativo",
+      "icone": "map",
+      "dur": 140
+    },
+    {
+      "tipo": "modulo",
+      "modulo": "geo",
+      "legenda": [
+        "Do campo ao memorial,",
+        "tudo na fazenda certa."
+      ],
+      "caminho": "Central da propriedade › Georreferenciamento",
+      "titulo": "Georreferenciamento",
+      "icone": "pin",
+      "dur": 135
+    },
+    {
+      "tipo": "fim",
+      "linhas": [
+        "Um mapa por fazenda.",
+        "Sempre a versão certa."
+      ]
+    }
+  ],
+  "legenda": "Qual é o KML certo da fazenda?\n\nUm está no pendrive do técnico que saiu. Outro, num e-mail de 2022, chamado \"CAR_final_v3\". O do projeto de licença tem uma área; o do CAR, outra; o do levantamento de campo, uma terceira.\n\nAí o cliente pede um mapa novo, ou o órgão pede um ajuste, e lá se vai uma manhã abrindo arquivo por arquivo para descobrir qual polígono vale. Pior: às vezes alguém usa a versão errada e o erro só aparece depois de protocolado.\n\nNo Prumo Hub, cada propriedade tem a sua central. No Mapa Interativo ficam o perímetro e as camadas de APP, Reserva Legal e uso consolidado, com importação de KML/KMZ. No Georreferenciamento ficam os vértices, o memorial, a planta e a ART, junto com o histórico do cliente.\n\nQuem entrar na equipe amanhã abre a fazenda e encontra o mapa certo, sem caçar arquivo.\n\nTeste em hub.prumo.site\n\n#georreferenciamento #cadastroambientalrural #engenhariaflorestal #consultoriaambiental #geotecnologia"
+}
