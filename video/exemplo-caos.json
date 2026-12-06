@@ -1,0 +1,72 @@
+{
+  "composicao": "Caos",
+  "tema": "Qual é o KML certo da fazenda? Caos de arquivos na área de trabalho → um mapa só no PRUMO",
+  "pilar": "Geotecnologia",
+  "gancho": [
+    "Qual desses é",
+    "o KML certo?"
+  ],
+  "arquivos": [
+    "boa_vista.kml",
+    "boa_vista_v2.kml",
+    "boa_vista_FINAL.kml",
+    "FINAL_agora_vai.kml",
+    "CAR_revisado_joao.kml",
+    "copia de copia (3).kml",
+    "usar_esse.kml",
+    "usar_esse_2.kml",
+    "nao_mexer.kml",
+    "perimetro_certo.kml",
+    "perimetro_NOVO.kml",
+    "car_2019.kml",
+    "car_2022_retificado.kml",
+    "levantamento.kmz",
+    "projeto_LO.kml",
+    "boa_vista (1).kml",
+    "mapa_do_whats.kml",
+    "v3_FINAL_FINAL.kml",
+    "NAO_USAR.kml",
+    "teste.kml"
+  ],
+  "legenda2": [
+    "Três arquivos.",
+    "Três áreas."
+  ],
+  "janelas": [
+    {
+      "nome": "boa_vista_FINAL.kml",
+      "area": "152,4 ha"
+    },
+    {
+      "nome": "usar_esse_2.kml",
+      "area": "147,9 ha"
+    },
+    {
+      "nome": "car_2022_retificado.kml",
+      "area": "139,6 ha"
+    }
+  ],
+  "soco": [
+    "E o técnico",
+    "que sabia",
+    "saiu em março."
+  ],
+  "legenda3": [
+    "Agora joga tudo",
+    "no PRUMO."
+  ],
+  "legenda4": [
+    "Tudo isso vira",
+    "um mapa só."
+  ],
+  "modulo": {
+    "modulo": "mapa",
+    "caminho": "Central da propriedade › Mapa interativo",
+    "titulo": "Mapa Interativo",
+    "icone": "map"
+  },
+  "fim": [
+    "Um mapa por fazenda.",
+    "Sempre a versão certa."
+  ]
+}
