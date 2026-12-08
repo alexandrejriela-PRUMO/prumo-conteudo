@@ -1,0 +1,62 @@
+{
+  "pilar": "Escala do escritório",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "ESCALA DO ESCRITÓRIO",
+      "titulo": "Seu escritório\nrecomeça do zero\na cada cliente?",
+      "destaque": [
+        "do",
+        "zero"
+      ],
+      "sub": "Mesmo serviço, mesma lista de documentos, mesma pergunta para o colega. Toda vez."
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "O jeito certo está\nna cabeça de alguém",
+      "destaque": [
+        "cabeça"
+      ],
+      "texto": "Quais documentos o órgão pede para essa atividade? Quem sabe é o técnico que tocou o último processo. Se ele está em campo ou de férias, o serviço espera."
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "Cada processo vira\num quebra-cabeça",
+      "destaque": [
+        "quebra-cabeça"
+      ],
+      "texto": "Sem lista padrão, cada um monta a sua. Falta a ART aqui, a matrícula atualizada ali. O órgão devolve com exigência e o cliente pergunta por que está demorando."
+    },
+    {
+      "tipo": "texto",
+      "num": 3,
+      "titulo": "Transforme o que\ndeu certo em checklist",
+      "destaque": [
+        "checklist"
+      ],
+      "texto": "Uma lista por serviço: renovação de licença, CAR, outorga, supressão. O que pedir ao cliente e o que conferir antes de protocolar. Quem chegou ontem faz igual a quem tem dez anos de casa."
+    },
+    {
+      "tipo": "texto",
+      "num": 4,
+      "titulo": "Tudo do cliente\nem um lugar só",
+      "destaque": [
+        "um",
+        "lugar",
+        "só"
+      ],
+      "texto": "Checklist não adianta se cada processo vive numa pasta diferente. Com licenças, documentos e prazos organizados por cliente, você vê o que está pendente na carteira inteira e consegue atender mais gente sem dobrar o retrabalho."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "No Prumo Hub, o checklist fica no sistema, não na cabeça de alguém.",
+      "texto": "Crie Modelos de Checklist em Licenças e Projetos e acompanhe vencidas, a vencer e vigentes de toda a carteira.",
+      "botao": "Conheça o Prumo Hub",
+      "site": "hub.prumo.site"
+    }
+  ],
+  "legenda": "Renovação de licença, CAR, outorga, supressão. O escritório faz esses serviços o ano inteiro. Mesmo assim, muita consultoria ainda começa cada um do zero.\n\nO jeito certo de montar o processo fica na cabeça de quem fez o último. Se essa pessoa está em campo, de férias ou saiu da empresa, o resto da equipe fica perguntando. Cada um monta a sua lista, esquece um documento, e o órgão devolve com exigência. O prazo do cliente estica e o retrabalho é seu.\n\nO que ajuda a crescer sem bagunça:\n– um checklist por tipo de serviço, com o que pedir ao cliente e o que conferir antes de protocolar;\n– tudo de cada cliente (licenças, documentos, prazos) num lugar só, para enxergar a carteira inteira.\n\nAssim, quem entrou ontem segue o mesmo caminho de quem tem dez anos de casa.\n\nNo Prumo Hub, você cria Modelos de Checklist em Licenças e Projetos e acompanha o que está vencido, a vencer e vigente de todos os clientes.\n\nTeste em hub.prumo.site\n\n#consultoriaambiental #engenhariaflorestal #licenciamentoambiental #gestãodeconsultoria #consultoriarural"
+}
