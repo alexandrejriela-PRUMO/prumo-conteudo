@@ -1,0 +1,192 @@
+{
+  "pilar": "Escala do escritório",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "DENTRO DO PRUMO HUB",
+      "titulo": "Quantos clientes\nseus estão em\nrisco hoje?",
+      "destaque": [
+        "risco",
+        "hoje"
+      ],
+      "sub": "Se para responder você precisa abrir cinco planilhas, arrasta pro lado. É assim que fica dentro do Prumo Hub."
+    },
+    {
+      "tipo": "tela",
+      "titulo": "Segunda, 7h40.\nA carteira numa tela só.",
+      "destaque": [
+        "numa",
+        "tela",
+        "só"
+      ],
+      "modulo": "indicadores",
+      "caminho": "Meu escritório  ›  Dashboard",
+      "dados": {
+        "saudacao": "Olá, Marina!",
+        "sub": "Resumo da carteira de clientes",
+        "itens": [
+          {
+            "rotulo": "Propriedades",
+            "valor": 42
+          },
+          {
+            "rotulo": "Em conformidade",
+            "valor": 31,
+            "cor": "verde"
+          },
+          {
+            "rotulo": "Alerta crítico",
+            "valor": 3,
+            "cor": "vermelho"
+          },
+          {
+            "rotulo": "Em atenção",
+            "valor": 8,
+            "cor": "amarelo"
+          },
+          {
+            "rotulo": "Regularidade média",
+            "valor": "84%",
+            "cor": "azul"
+          }
+        ]
+      },
+      "texto": "Antes do café, você já sabe: 3 clientes pedem ação."
+    },
+    {
+      "tipo": "tela",
+      "titulo": "Vermelho primeiro.\nO resto pode esperar.",
+      "destaque": [
+        "vermelho"
+      ],
+      "modulo": "cartoes",
+      "caminho": "Meu escritório  ›  Dashboard",
+      "dados": {
+        "itens": [
+          {
+            "nome": "Fazenda Boa Vista",
+            "local": "Região Central / RS",
+            "situacao": "CRÍTICA",
+            "cor": "vermelho",
+            "pct": 42,
+            "alertas": 2,
+            "processos": 1,
+            "licencas": "3/5"
+          },
+          {
+            "nome": "Granja Três Irmãos",
+            "local": "Planalto / RS",
+            "situacao": "ATENÇÃO",
+            "cor": "amarelo",
+            "pct": 71,
+            "alertas": 1,
+            "processos": 0,
+            "licencas": "4/5"
+          }
+        ]
+      },
+      "texto": "Alertas, processos e licenças de cada propriedade viram um sinal só."
+    },
+    {
+      "tipo": "tela",
+      "titulo": "O satélite viu.\nO sistema avisou.",
+      "destaque": [
+        "satélite"
+      ],
+      "modulo": "alertas",
+      "caminho": "Central da propriedade  ›  Alertas de Infrações",
+      "dados": {
+        "camada": "MapBiomas",
+        "alerta": "Alerta de desmatamento",
+        "propriedade": "Fazenda Boa Vista",
+        "area_ha": "3,2 ha",
+        "data": "02/12/2026"
+      },
+      "texto": "O alerta aparece em cima do mapa da propriedade. Você liga para o produtor no mesmo dia, não quando a notificação chegar."
+    },
+    {
+      "tipo": "tela",
+      "titulo": "O produtor entende\nde primeira.",
+      "destaque": [
+        "de",
+        "primeira"
+      ],
+      "modulo": "termometro",
+      "caminho": "Central da propriedade  ›  Termômetro de Regularidade",
+      "dados": {
+        "propriedade": "Fazenda Boa Vista",
+        "pct": 42,
+        "nivel": "Crítico",
+        "cor": "vermelho",
+        "frase": "Situação crítica: ação imediata para evitar autos de infração.",
+        "pendencias": [
+          "Alerta MapBiomas em aberto",
+          "LO vence em 18 dias",
+          "Processo administrativo"
+        ]
+      },
+      "texto": "O Termômetro resume a situação num número. Baixa o PDF e manda para o cliente."
+    },
+    {
+      "tipo": "tela",
+      "titulo": "Vencimento não pega\nninguém de surpresa.",
+      "destaque": [
+        "surpresa"
+      ],
+      "modulo": "licencas",
+      "caminho": "Central da propriedade  ›  Licenças e Projetos",
+      "dados": {
+        "contadores": [
+          {
+            "rotulo": "Vencidas",
+            "valor": 1,
+            "cor": "vermelho",
+            "pct": 3
+          },
+          {
+            "rotulo": "A vencer",
+            "valor": 6,
+            "cor": "amarelo",
+            "pct": 14
+          },
+          {
+            "rotulo": "Vigentes",
+            "valor": 36,
+            "cor": "verde",
+            "pct": 83
+          }
+        ],
+        "lista": [
+          {
+            "doc": "LO · Fazenda Boa Vista",
+            "cliente": "Licença de Operação",
+            "prazo": "vence em 18 dias",
+            "cor": "amarelo"
+          },
+          {
+            "doc": "Outorga · Sítio Esperança",
+            "cliente": "Uso de água para irrigação",
+            "prazo": "vence em 46 dias",
+            "cor": "amarelo"
+          },
+          {
+            "doc": "LI · Agropecuária Sul",
+            "cliente": "Licença de Instalação",
+            "prazo": "vencida há 3 dias",
+            "cor": "vermelho"
+          }
+        ]
+      },
+      "texto": "Vencidas, a vencer e vigentes de toda a carteira, com o prazo de cada uma."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Isso tudo é o Prumo Hub.",
+      "texto": "Feito dentro de uma consultoria de engenharia rural, para quem cuida de dezenas de propriedades ao mesmo tempo.",
+      "botao": "Agende uma demonstração",
+      "site": "hub.prumo.site"
+    }
+  ],
+  "legenda": "Segunda de manhã. Quantos clientes seus estão com problema agora?\n\nSe para responder você abre a planilha de licenças, o mapa de cada fazenda, o e-mail e o Diário Oficial, a resposta chega na quarta. E aí já pode ser tarde.\n\nNo Prumo Hub, a primeira tela já mostra a carteira inteira: quantas propriedades estão em dia, quantas pedem atenção e quais são críticas. Cada cliente vira um cartão com alertas, processos e licenças somados num sinal só.\n\nAbriu a propriedade crítica? O alerta do MapBiomas está em cima do mapa. O Termômetro de Regularidade resume a situação num número, e o PDF sai pronto para mandar ao produtor. E as licenças de todos os clientes ficam separadas em vencidas, a vencer e vigentes.\n\nAs telas do carrossel são do sistema, com dados fictícios.\n\nTeste em hub.prumo.site\n\n#consultoriaambiental #engenhariaflorestal #licenciamentoambiental #mapbiomas #gestãodeconsultoria #consultoriarural"
+}
