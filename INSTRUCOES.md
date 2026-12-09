@@ -38,7 +38,12 @@ Antes de escolher o tema, ler `historico.md`: não repetir pilar do último post
 - Funcionalidades do Prumo Hub que podem ser citadas: gestão de CAR, licenças com alerta de vencimento,
   acompanhamento de processos, alertas MapBiomas, monitoramento do DOE/FEPAM, CRM e pipeline, orçamentos e
   contratos, cobrança integrada, emissão de NF, equipe, portal do cliente, Rute (assistente no WhatsApp).
-- Sem foto gerada por IA. Artes só com tipografia (modelo em `sistema/render.py`).
+- **Mostrar o produto.** Pedido do Alexandre (09/12/2026): os posts devem mostrar funcionalidades reais do Hub de
+  forma criativa, não só falar da dor. Pelo menos metade dos carrosséis usa slides `tela` (telas do Hub recriadas
+  com dados fictícios) contando uma pequena história (ex.: "Segunda, 7h40" → dashboard → cartão crítico → alerta
+  → termômetro). Ideias prontas em `catalogo-telas.md`, seção "Pauta de funcionalidades".
+- Sem foto gerada por IA. Artes com tipografia e telas desenhadas em código (modelo em `sistema/render.py` e
+  `sistema/telas.py`).
   Se o Alexandre mandar foto dele, pode usar como fundo (pedir antes).
 - Legenda: 600 a 1.200 caracteres, parágrafos curtos, termina com "Teste em hub.prumo.site" e 4 a 6 hashtags de nicho.
 
@@ -63,6 +68,21 @@ Modelo do `post.json` (ver exemplo real em `posts/2026-11-22-prazo-120-dias/post
 ```
 
 Imagem única: `{"tipo": "unico", "selo": "...", "titulo": "...", "destaque": [...], "sub": "..."}`.
+
+Slide com tela do Hub (conta como slide do meio do carrossel; exemplo completo em
+`posts/2026-12-09-carteira-numa-tela/post.json`):
+
+```json
+{"tipo": "tela", "titulo": "O satélite viu.\nO sistema avisou.", "destaque": ["satélite"],
+ "modulo": "alertas", "caminho": "Central da propriedade  ›  Alertas de Infrações",
+ "dados": {...}, "texto": "Uma ou duas linhas curtas."}
+```
+
+Módulos prontos em `sistema/telas.py`: `indicadores` (dashboard da carteira), `cartoes` (cartões de propriedade
+com selo e anel de %), `alertas` (mapa com alerta MapBiomas), `termometro` (Termômetro de Regularidade),
+`licencas` (vencidas / a vencer / vigentes + lista). Para outra tela (CRM, processos, financeiro...), criar uma
+função nova em `telas.py` no mesmo estilo, sempre com dados fictícios. Título da tela com até 2 linhas e texto
+com até 2 linhas, senão a janela fica apertada.
 
 Gerar as artes: `python3 sistema/render.py posts/AAAA-MM-DD-slug/post.json posts/AAAA-MM-DD-slug`
 (precisa de `pip install --break-system-packages cairosvg` se não estiver instalado).

@@ -49,3 +49,26 @@ para inspirar posts e cenas. **Nunca publicar print real.** Nos posts e vídeos,
 - Nunca mostrar nome, CPF/CNPJ, número de auto, telefone, e-mail, valor financeiro ou cidade de cliente real.
 - O WhatsApp do Hub está temporariamente fora do ar (responsabilidade do dev). Até ele confirmar que voltou,
   não fazer post cuja promessa principal seja "o alerta chega no seu WhatsApp".
+
+## Pauta de funcionalidades (ideias de post mostrando o Hub)
+
+Criada em 09/12/2026. Ir marcando no `historico.md` o que já saiu. Dados sempre fictícios.
+
+| Funcionalidade | Gancho possível | Pilar | Tela/módulo |
+|---|---|---|---|
+| Dashboard da carteira + termômetro | "Quantos clientes seus estão em risco hoje?" | Escala | indicadores, cartoes, termometro (feito 09/12) |
+| Monitoramento DOE-RS/FEPAM | "O Diário Oficial publicou. Você leu?" | Risco e monitoramento | nova: faixa "verificação automática diária" + cartão de processo |
+| Processos: administrativo, civil, criminal | "Um desmate, três processos diferentes" | Técnico e regulatório | nova: abas e cartões de processo |
+| CRM em quadro | "Seu funil comercial cabe em 4 colunas" | Comercial e financeiro | nova: Prospect → Em andamento → Negociação → Cliente |
+| Portal do Cliente | "E a licença, já saiu?" (o produtor para de ligar) | Organização e histórico | nova: visão do produtor com documentos para baixar |
+| Minha Equipe com permissão por módulo | "O estagiário não precisa ver o financeiro" | Escala | nova: lista da equipe com chaves por módulo |
+| Mapa: KML/KMZ, camadas APP e RL, medição | "Desenhou, mediu, sobrepôs. Sem sair do navegador" | Geotecnologia | nova: mapa com camadas ligadas |
+| PRAD interativo | "PRAD que o produtor consegue acompanhar" | Técnico e regulatório | nova: fluxograma de etapas |
+| Relatórios personalizados | "Relatório de 40 clientes em um clique" | Escala | nova: escolha das fontes de dados |
+| Painel Financeiro | "Quanto entra no mês que vem?" | Comercial e financeiro | nova: receita, despesa e saldo projetado (fictícios) |
+| Notificações com prazo configurável | "Aviso 120, 60 e 15 dias antes" (sem prometer WhatsApp) | Controle de prazos | nova: cartões de antecedência |
+| Ativos: CRA, servidão, PSA, carbono | "Excedente de Reserva Legal também é receita" | Ativos ambientais | nova: cartões dos ativos da propriedade |
+| Drone (GeoTIFF), clima e commodities | "O voo do drone vai direto para a fazenda certa" | Geotecnologia | nova: upload e camada no mapa |
+| Crédito rural e frustração de safra | "A safra quebrou. O laudo está pronto?" | Comercial e financeiro | nova: cartão da operação de crédito |
+
+Não anunciar como pronto: Notas Fiscais NF-e, Modo Campo, alerta por WhatsApp (enquanto estiver fora do ar).

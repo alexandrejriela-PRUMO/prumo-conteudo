@@ -4,6 +4,7 @@ Uso: python3 sistema/render.py post.json pasta_saida
 O post.json segue o modelo descrito em INSTRUCOES.md.
 """
 import os, re, io, cairosvg
+import telas
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -174,9 +175,31 @@ def slide_unico(s, n, total):
     return im
 
 
+def _F(peso, tam):
+    return font({"bold": BOLD, "med": MED, "reg": REG}[peso], tam)
+
+
+def slide_tela(s, n, total):
+    """Tela do Hub recriada com dados ficticios: titulo em cima, janela no meio, texto curto embaixo.
+    s: {tipo: "tela", num?, titulo, destaque, modulo, caminho, dados, texto}"""
+    im = fundo(); por_logo(im); d = ImageDraw.Draw(im)
+    y = 250
+    y = bloco(d, 70, y, s["titulo"], font(BOLD, 60), WHITE, 940, 1.14, s.get("destaque"))
+    ft = font(REG, 34)
+    linhas = quebra(s.get("texto", ""), ft, 940, d) if s.get("texto") else []
+    th = len(linhas) * 48
+    fim = H - 130 - (th + 36 if linhas else 0)
+    area = telas.janela(im, (60, y + 34, W - 60, fim), s["caminho"], _F)
+    getattr(telas, s["modulo"])(im, area, s["dados"], _F)
+    d = ImageDraw.Draw(im)
+    bloco(d, 70, fim + 30, s.get("texto", ""), ft, SOFT, 940, 1.41)
+    rodape(d, n, total)
+    return im
+
+
 def render(slides, pasta):
     os.makedirs(pasta, exist_ok=True)
-    fn = {"capa": slide_capa, "texto": slide_texto, "cta": slide_cta, "unico": slide_unico}
+    fn = {"capa": slide_capa, "texto": slide_texto, "cta": slide_cta, "unico": slide_unico, "tela": slide_tela}
     out = []
     for i, s in enumerate(slides, 1):
         p = f"{pasta}/slide_{i:02d}.jpg"
