@@ -1,0 +1,17 @@
+{
+  "pilar": "Técnico e regulatório",
+  "formato": "unico",
+  "slides": [
+    {
+      "tipo": "unico",
+      "selo": "TÉCNICO E REGULATÓRIO",
+      "titulo": "Um desmate.\nTrês processos.",
+      "destaque": [
+        "três",
+        "processos"
+      ],
+      "sub": "Pagar a multa não encerra o processo\ncriminal nem a obrigação de recuperar\na área degradada."
+    }
+  ],
+  "legenda": "Um desmate. Três processos.\n\nO cliente abriu uma área sem autorização, levou o auto de infração, pagou a multa e achou que o assunto tinha morrido. Não morreu.\n\nA Constituição separa as esferas: quem causa dano ambiental responde a sanções penais e administrativas, independentemente da obrigação de reparar o dano (CF, art. 225, §3º). E a reparação independe de culpa (Lei 6.938/1981, art. 14, §1º).\n\nNa prática, o mesmo fato pode virar:\n• processo administrativo no órgão ambiental (auto, multa, embargo);\n• ação civil pedindo a recuperação da área;\n• processo criminal.\n\nCada um com seu prazo, seu andamento e sua papelada. Acompanhar só um deixa o cliente descoberto nos outros dois.\n\nNo Prumo Hub, a tela de Processos da central da propriedade separa administrativos, civis e criminais, com matéria, situação e histórico de cada um à vista da equipe.\n\nTeste em hub.prumo.site\n\n#consultoriaambiental #direitoambiental #licenciamentoambiental #engenhariaflorestal #codigoflorestal"
+}
