@@ -1,0 +1,57 @@
+{
+  "tema": "Equipe com permissão por módulo, portal do cliente e relatórios: cada um vê só o que precisa",
+  "pilar": "Escala do escritório",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "linhas": [
+        "O estagiário",
+        "vê o financeiro?"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "legenda": [
+        "Escritório cresceu.",
+        "E o acesso?"
+      ],
+      "itens": [
+        "Uma senha só, passada no grupo",
+        "Todo mundo vê contrato e valor",
+        "O técnico saiu e a senha é a mesma"
+      ]
+    },
+    {
+      "tipo": "modulo",
+      "modulo": "equipe",
+      "legenda": [
+        "Cada um vê",
+        "só o que precisa."
+      ],
+      "caminho": "Meu escritório › Minha Equipe",
+      "titulo": "Minha Equipe",
+      "icone": "users",
+      "dur": 150
+    },
+    {
+      "tipo": "modulo",
+      "modulo": "relatorios",
+      "legenda": [
+        "E cada um recebe",
+        "o relatório certo."
+      ],
+      "caminho": "Relatórios",
+      "titulo": "Relatórios",
+      "icone": "chart",
+      "dur": 130
+    },
+    {
+      "tipo": "fim",
+      "linhas": [
+        "Equipe maior,",
+        "bagunça menor."
+      ]
+    }
+  ],
+  "legenda": "O estagiário precisa ver o financeiro do escritório? E o técnico de campo, precisa abrir os contratos?\n\nQuando a consultoria cresce, o acesso costuma ficar igual ao começo: uma senha só, passada no grupo, e todo mundo vendo tudo. Aí alguém sai da equipe e a senha continua a mesma.\n\nNo Prumo Hub, você cadastra a equipe e escolhe quais módulos cada pessoa enxerga: licenças, CRM, financeiro. O estagiário cuida das licenças. O financeiro fica com quem cuida do financeiro.\n\nO produtor também tem o lugar dele: no Portal do Cliente ele baixa CAR, LO e laudos sem precisar ligar para perguntar.\n\nE os relatórios saem prontos para cada um: a carteira para você, a situação ambiental para o produtor, as condicionantes para o empreendimento.\n\nEquipe maior, bagunça menor.\n\nTeste em hub.prumo.site\n\n#consultoriaambiental #engenhariaflorestal #licenciamentoambiental #gestaoambiental #agronomia"
+}
