@@ -1,0 +1,83 @@
+{
+  "pilar": "Risco e monitoramento",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "RISCO E MONITORAMENTO",
+      "titulo": "O Diário Oficial\npublicou.\nVocê leu?",
+      "destaque": ["você", "leu"],
+      "sub": "Quando a intimação não chega pelo correio, ela pode sair no Diário Oficial. E o processo anda do mesmo jeito."
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "Endereço velho não\nsegura o processo.",
+      "destaque": ["não", "segura"],
+      "texto": "Se o órgão não encontra o autuado no endereço, a intimação do auto de infração pode ser feita por edital. O produtor mudou, o cadastro ficou para trás, e ninguém fica sabendo.",
+      "fonte": "Decreto 6.514/2008, art. 96, §1º, IV"
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "O processo anda\nmesmo sem você.",
+      "destaque": ["sem", "você"],
+      "texto": "A própria intimação avisa que o processo continua mesmo se o interessado não aparecer. Quem não leu a publicação pode perder a janela de defesa, de desconto ou de parcelamento da multa.",
+      "fonte": "Lei 9.784/1999, art. 26  ·  Decreto 6.514/2008, art. 96, §5º"
+    },
+    {
+      "tipo": "tela",
+      "titulo": "O Diário saiu.\nO Hub conferiu.",
+      "destaque": ["conferiu"],
+      "modulo": "doe",
+      "caminho": "Central da propriedade  ›  Processos",
+      "dados": {
+        "orgao": "DOE-RS / FEPAM",
+        "ultima": "Última verificação: hoje",
+        "achados": "1 novo processo encontrado",
+        "processo": {
+          "selos": [{"txt": "Administrativo", "cor": "azul"}, {"txt": "NOVO", "cor": "amarelo", "cheio": true}],
+          "titulo": "Fazenda Santa Clara · AI nº 0318/2026",
+          "materia": "Supressão de vegetação nativa sem autorização",
+          "info": "Região Central / RS  ·  publicado no DOE em 14/12/2026"
+        }
+      },
+      "texto": "Verificação automática todo dia. E o botão Verificar Agora, se não quiser esperar."
+    },
+    {
+      "tipo": "tela",
+      "titulo": "Cada processo na\npasta do cliente certo.",
+      "destaque": ["cliente", "certo"],
+      "modulo": "processos",
+      "caminho": "Central da propriedade  ›  Processos",
+      "dados": {
+        "abas": [{"txt": "Administrativos", "n": 2}, {"txt": "Civis", "n": 0}, {"txt": "Criminais", "n": 0}],
+        "ativa": 0,
+        "itens": [
+          {
+            "novo": true,
+            "selos": [{"txt": "Administrativo", "cor": "azul"}, {"txt": "NOVO", "cor": "amarelo", "cheio": true}],
+            "titulo": "AI nº 0318/2026",
+            "materia": "Supressão de vegetação nativa sem autorização",
+            "info": "Região Central / RS  ·  publicado em 14/12/2026"
+          },
+          {
+            "selos": [{"txt": "Administrativo", "cor": "azul"}, {"txt": "Suspenso", "cor": "cinza"}],
+            "titulo": "AI nº 0127/2025",
+            "materia": "Intervenção em APP de curso d'água",
+            "info": "Região Central / RS  ·  aberto em 03/2025"
+          }
+        ]
+      },
+      "texto": "Administrativo, civil ou criminal: matéria, situação e histórico à vista da equipe."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Quem lê o Diário Oficial no seu escritório?",
+      "texto": "No Prumo Hub, a verificação é diária e o processo novo aparece na propriedade certa.",
+      "botao": "Agende uma demonstração",
+      "site": "hub.prumo.site"
+    }
+  ],
+  "legenda": "O Diário Oficial publicou. Você leu?\n\nO produtor mudou de endereço, o cadastro no órgão ficou para trás, e a carta com o auto de infração voltou. O processo para? Não.\n\nNa esfera federal, quando o autuado não é localizado no endereço, a intimação pode ser feita por edital (Decreto 6.514/2008, art. 96, §1º, IV). E a regra do processo administrativo federal é clara: a intimação avisa que o processo continua mesmo que o interessado não apareça (Lei 9.784/1999, art. 26).\n\nResultado: a janela para defesa, desconto ou parcelamento da multa pode passar sem ninguém do escritório ver.\n\nNo Prumo Hub, a tela de Processos de cada propriedade tem o monitoramento do DOE-RS / FEPAM, com verificação automática diária de novos processos administrativos. O que aparece fica na pasta do cliente, separado em administrativo, civil ou criminal, com histórico à vista da equipe.\n\nAs telas do carrossel são do sistema, com dados fictícios.\n\nTeste em hub.prumo.site\n\n#consultoriaambiental #licenciamentoambiental #autodeinfracao #engenhariaflorestal #fepam #direitoambiental"
+}
