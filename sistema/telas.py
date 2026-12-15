@@ -222,3 +222,78 @@ def alertas(im, area, dados, F):
     d.rounded_rectangle([x, cy, x + 12, y1], radius=6, fill=RED)
     d.text((x + 34, cy + 18), dados["alerta"], font=F("bold", 30), fill=INK)
     d.text((x + 34, cy + 66), f'{dados["propriedade"]}  ·  {dados["area_ha"]}  ·  {dados["data"]}', font=F("reg", 24), fill=SUB)
+
+
+def _botao(d, x, y, txt, F, cor=GREEN, tam=22, contorno=False):
+    f = F("bold", tam)
+    w = d.textlength(txt, font=f) + 44
+    h = tam + 26
+    if contorno:
+        d.rounded_rectangle([x, y, x + w, y + h], radius=h // 2, fill=WHITE, outline=LINE, width=2)
+        d.text((x + 22, y + 11), txt, font=f, fill=INK)
+    else:
+        d.rounded_rectangle([x, y, x + w, y + h], radius=h // 2, fill=cor)
+        d.text((x + 22, y + 11), txt, font=f, fill=WHITE)
+    return x + w
+
+
+def _cartao_processo(d, x, y, x1, it, F, novo=False):
+    """Cartão de processo: selos e botões no topo, auto, matéria, local/data. Devolve y final."""
+    h = 196
+    d.rounded_rectangle([x, y, x1, y + h], radius=20, fill=WHITE, outline=AMBER if novo else LINE, width=3 if novo else 2)
+    if novo:
+        d.rounded_rectangle([x, y, x + 12, y + h], radius=6, fill=AMBER)
+    sx = x + 32
+    for s in it["selos"]:
+        sx = _selo(d, sx, y + 20, s["txt"], s["cor"], F, 20, cheio=s.get("cheio", False)) + 12
+    fb = F("bold", 20)
+    we = d.textlength("Editar", font=fb) + 44
+    wh = d.textlength("Histórico", font=fb) + 44
+    _botao(d, x1 - 26 - we - 12 - wh, y + 18, "Histórico", F, tam=20, contorno=True)
+    _botao(d, x1 - 26 - we, y + 18, "Editar", F, tam=20, contorno=True)
+    d.text((x + 32, y + 72), it["titulo"], font=F("bold", 30), fill=INK)
+    d.text((x + 32, y + 116), it["materia"], font=F("med", 24), fill=INK)
+    d.text((x + 32, y + 152), it["info"], font=F("reg", 22), fill=SUB)
+    return y + h
+
+
+def doe(im, area, dados, F):
+    """Monitoramento do Diário Oficial na tela de Processos.
+    dados: {orgao, ultima, achados, processo:{selos, titulo, materia, info}}"""
+    x, y, x1, y1 = area
+    d = ImageDraw.Draw(im, "RGBA")
+    # faixa de monitoramento
+    fh = 196
+    d.rounded_rectangle([x, y, x1, y + fh], radius=20, fill=GREEN_S)
+    d.ellipse([x + 26, y + 28, x + 82, y + 84], fill=GREEN)
+    # ícone de lupa
+    d.ellipse([x + 39, y + 40, x + 63, y + 64], outline=WHITE, width=4)
+    d.line([(x + 60, y + 61), (x + 70, y + 71)], fill=WHITE, width=5)
+    d.text((x + 102, y + 26), f'Monitoramento {dados["orgao"]}', font=F("bold", 28), fill=(6, 78, 59))
+    d.text((x + 102, y + 66), "Verificação automática diária de", font=F("reg", 23), fill=(6, 95, 70))
+    d.text((x + 102, y + 96), "novos processos administrativos", font=F("reg", 23), fill=(6, 95, 70))
+    _botao(d, x + 102, y + 138, "Verificar Agora", F, tam=21)
+    d.text((x1 - 26 - d.textlength(dados["ultima"], font=F("med", 21)), y + 148), dados["ultima"], font=F("med", 21), fill=(6, 95, 70))
+    # resultado
+    ry = y + fh + 30
+    d.text((x, ry), dados["achados"], font=F("bold", 26), fill=AMBER)
+    _cartao_processo(d, x, ry + 50, x1, dados["processo"], F, novo=True)
+
+
+def processos(im, area, dados, F):
+    """Processos da propriedade em abas. dados: {abas:[{txt, n}], ativa, itens:[{selos, titulo, materia, info}]}"""
+    x, y, x1, y1 = area
+    d = ImageDraw.Draw(im, "RGBA")
+    ax = x
+    for i, a in enumerate(dados["abas"]):
+        t = f'{a["txt"]} ({a["n"]})'
+        f = F("bold" if i == dados.get("ativa", 0) else "med", 24)
+        w = d.textlength(t, font=f)
+        d.text((ax, y), t, font=f, fill=INK if i == dados.get("ativa", 0) else SUB)
+        if i == dados.get("ativa", 0):
+            d.rounded_rectangle([ax, y + 42, ax + w, y + 48], radius=3, fill=GREEN)
+        ax += w + 40
+    d.line([(x, y + 50), (x1, y + 50)], fill=LINE, width=2)
+    cy = y + 74
+    for it in dados["itens"]:
+        cy = _cartao_processo(d, x, cy, x1, it, F, novo=it.get("novo", False)) + 18
