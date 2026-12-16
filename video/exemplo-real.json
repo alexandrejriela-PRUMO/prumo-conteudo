@@ -1,0 +1,30 @@
+{
+  "composicao": "Real",
+  "tema": "Campo nativo do Pampa visto do satélite: o dado oficial do MapBiomas e o alerta que cai na fazenda certa no PRUMO Hub",
+  "pilar": "Risco e monitoramento",
+  "gancho": ["O satélite", "já viu essa lavoura."],
+  "rotulo": "PAMPA · RIO GRANDE DO SUL",
+  "dado": {
+    "titulo": "Campo nativo no Pampa brasileiro",
+    "de": {"ano": 1985, "valor": 9.8},
+    "para": {"ano": 2024, "valor": 5.9},
+    "unidade": "milhões\nde hectares",
+    "fonte": "Fonte: MapBiomas, Coleção 10 (out/2025)"
+  },
+  "credito": "Imagem de satélite: NASA Earth Observatory (Blue Marble)",
+  "sat_dur": 300,
+  "modulos": [
+    {"modulo": "alertas", "legenda": ["O alerta cai na", "fazenda certa."], "caminho": "Central da propriedade › Alertas de infrações", "titulo": "Alertas de Infrações", "icone": "alert", "dur": 160},
+    {"modulo": "termometro", "legenda": ["E mostra quem", "precisa de você."], "caminho": "Central da propriedade › Termômetro", "titulo": "Termômetro de Regularidade", "icone": "gauge", "dur": 110}
+  ],
+  "fim": ["Veja antes", "do fiscal."],
+  "fim_dur": 150,
+  "legendas": [
+    {"de": 112, "ate": 205, "texto": "Em 1985, o Pampa tinha 9,8 milhões de hectares de campo nativo."},
+    {"de": 205, "ate": 296, "texto": "Em 2024, sobravam 5,9 milhões."},
+    {"de": 300, "ate": 372, "texto": "Lavoura nova em cima de campo aparece no satélite."},
+    {"de": 372, "ate": 448, "texto": "No PRUMO Hub, o alerta cai na fazenda certa, cruzado com o CAR."},
+    {"de": 454, "ate": 552, "texto": "E o Termômetro mostra qual cliente precisa de você primeiro."},
+    {"de": 560, "ate": 690, "texto": "Veja antes do fiscal. Agende uma demonstração."}
+  ]
+}
