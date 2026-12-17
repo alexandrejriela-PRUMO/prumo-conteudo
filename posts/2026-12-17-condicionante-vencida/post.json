@@ -1,0 +1,14 @@
+{
+  "pilar": "Controle de prazos",
+  "formato": "unico",
+  "slides": [
+    {
+      "tipo": "unico",
+      "selo": "CONTROLE DE PRAZOS",
+      "titulo": "Licença vigente.\nCondicionante vencida.",
+      "destaque": ["condicionante", "vencida"],
+      "sub": "Deixar de cumprir condicionante já é\ninfração, com a mesma multa de quem\nopera sem licença.\n\nDecreto 6.514/2008, art. 66"
+    }
+  ],
+  "legenda": "Licença vigente. Condicionante vencida.\n\nA LO está dentro da validade e o cliente está tranquilo. Mas o relatório semestral de monitoramento, que era condicionante da licença, não foi entregue. Ninguém lembrou.\n\nIsso já é infração. Quem deixa de atender a condicionantes estabelecidas na licença ambiental incorre nas mesmas multas de quem opera sem licença: de R$ 500 a R$ 10 milhões (Decreto 6.514/2008, art. 66, parágrafo único, II).\n\nO problema é que a validade da licença é uma data só. As condicionantes são várias, cada uma com seu prazo: relatório de monitoramento, análise de efluente, plantio de compensação, comprovante de destinação de resíduos. E ficam escondidas no meio do PDF da licença.\n\nNo Prumo Hub, as licenças e os documentos técnicos de cada cliente ficam cadastrados com prazo, e você escolhe com quantos dias de antecedência quer ser avisado, de 1 a 120. A tela de licenças mostra o que está vencido, a vencer e em dia, cliente por cliente.\n\nTeste em hub.prumo.site\n\n#consultoriaambiental #licenciamentoambiental #condicionantes #engenhariaflorestal #gestaoambiental"
+}
