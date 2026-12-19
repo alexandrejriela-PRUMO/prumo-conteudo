@@ -1,0 +1,14 @@
+{
+  "tema": "Crédito rural e PRODES: o que o banco vai conferir a partir de 2027 e como o consultor se antecipa",
+  "pilar": "Técnico e regulatório",
+  "fonte": "Resolução CMN 5.303/2026 (MCR, capítulo 2, seção 9); nota do Ministério da Fazenda de maio/2026 e página do MMA sobre o Manual de Crédito Rural, conferidas em 19/12/2026",
+  "cenas": [
+    {"tipo": "gancho", "linhas": ["Seu cliente passa", "no crédito rural?"]},
+    {"tipo": "lista", "legenda": ["O banco vai", "conferir o desmate."], "itens": ["Consulta a lista do PRODES", "Procura desmate após 31/07/2019", "Se achar, só libera com documento"], "dur": 140},
+    {"tipo": "lista", "legenda": ["O que vale", "como documento"], "itens": ["Autorização de supressão (ASV)", "PRAD ou termo do PRA em curso", "TAC ou termo com o órgão ambiental", "Laudo que descarta o desmate"], "dur": 170},
+    {"tipo": "modulo", "modulo": "mapa", "legenda": ["Confira a fazenda", "antes do banco."], "caminho": "Central da propriedade › Mapa interativo", "titulo": "Mapa Interativo", "icone": "map", "dur": 135},
+    {"tipo": "modulo", "modulo": "relatorios", "legenda": ["E leve a situação", "já no papel."], "caminho": "Relatórios", "titulo": "Relatórios", "icone": "chart", "dur": 140},
+    {"tipo": "fim", "linhas": ["Descubra antes", "do gerente."]}
+  ],
+  "legenda": "Seu cliente passa no crédito rural em 2027?\n\nO banco vai ter que consultar a lista do PRODES antes de liberar o financiamento. Se o imóvel tiver supressão de vegetação nativa depois de 31/07/2019, o crédito só sai com documento: autorização de supressão, PRAD ou termo do PRA em andamento, TAC, termo de compromisso com o órgão ambiental ou laudo que comprove que não houve desmate.\n\nQuando começa (Resolução CMN 5.303/2026):\n▪ mais de 15 módulos fiscais: 4 de janeiro de 2027\n▪ mais de 4 e até 15 módulos: 1º de julho de 2027\n▪ até 4 módulos: 3 de janeiro de 2028\n\nO pior momento para descobrir a pendência é na mesa do gerente, com a safra esperando.\n\nNo Prumo Hub, você abre a propriedade, confere CAR, APP e Reserva Legal no mapa, acompanha alertas e processos e gera o relatório da situação ambiental para o produtor.\n\nComece pelos clientes com imóvel maior: são os primeiros da fila.\n\nTeste em hub.prumo.site\n\n#creditorural #prodes #consultoriaambiental #engenhariaflorestal #regularizacaoambiental"
+}

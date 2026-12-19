@@ -428,12 +428,12 @@ const Mapa: React.FC = () => {
         {layers.map((l, i) => {
           const o = on(i);
           return (
-            <div key={l.t} style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '14px 14px', marginBottom: 12, borderRadius: 14, background: '#fff', border: `2px solid ${o > 0.5 ? l.c : U.line}`}}>
-              <div style={{display: 'flex', alignItems: 'center', gap: 10}}>
-                <span style={{width: 16, height: 16, borderRadius: 4, background: l.c, display: 'inline-block'}} />
-                <span style={{fontWeight: 700, fontSize: 19, color: U.ink, whiteSpace: 'nowrap'}}>{l.t}</span>
+            <div key={l.t} style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, padding: '14px 10px', marginBottom: 12, borderRadius: 14, background: '#fff', border: `2px solid ${o > 0.5 ? l.c : U.line}`}}>
+              <div style={{display: 'flex', alignItems: 'center', gap: 8}}>
+                <span style={{width: 16, height: 16, borderRadius: 4, background: l.c, display: 'inline-block', flexShrink: 0}} />
+                <span style={{fontWeight: 700, fontSize: 17, color: U.ink, whiteSpace: 'nowrap'}}>{l.t}</span>
               </div>
-              <div style={{width: 44, height: 24, borderRadius: 12, background: o > 0.5 ? l.c : '#CBD5E1', position: 'relative'}}>
+              <div style={{width: 44, height: 24, flexShrink: 0, borderRadius: 12, background: o > 0.5 ? l.c : '#CBD5E1', position: 'relative'}}>
                 <div style={{position: 'absolute', top: 3, left: 3 + 20 * o, width: 18, height: 18, borderRadius: '50%', background: '#fff'}} />
               </div>
             </div>
@@ -1081,7 +1081,7 @@ const Credito: React.FC = () => {
 type RepRow = {i: string; t: string; warn?: boolean};
 const REPS: {aud: string; head: string; title: string; sub: string; rows: RepRow[]; viz: 'bars' | 'gauge' | 'grid'}[] = [
   {
-    aud: 'Consultor', head: '#B45309', title: 'Sua carteira', sub: 'Gestão · setembro/2026', viz: 'bars',
+    aud: 'Consultor', head: '#B45309', title: 'Sua carteira', sub: 'Gestão · visão do mês', viz: 'bars',
     rows: [
       {i: 'users', t: '48 clientes ativos'},
       {i: 'cal', t: '12 licenças a vencer'},
