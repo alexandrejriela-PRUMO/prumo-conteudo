@@ -297,3 +297,67 @@ def processos(im, area, dados, F):
     cy = y + 74
     for it in dados["itens"]:
         cy = _cartao_processo(d, x, cy, x1, it, F, novo=it.get("novo", False)) + 18
+
+
+def mapa(im, area, dados, F):
+    """Mapa Interativo com camadas (perímetro, APP, Reserva Legal) e área medida.
+    dados: {camadas:[{txt, cor}], titulo, info}"""
+    x, y, x1, y1 = area
+    mh = y1 - y - 150 - 62
+    mapa_ = Image.new("RGBA", (int(x1 - x), int(mh)), (88, 132, 58, 255))
+    md = ImageDraw.Draw(mapa_, "RGBA")
+    W_, H_ = mapa_.size
+    # talhões e lavouras (fundo tipo satélite)
+    md.polygon([(0, 0), (W_ * .45, 0), (W_ * .40, H_ * .42), (0, H_ * .48)], fill=(120, 150, 70))
+    md.polygon([(W_ * .45, 0), (W_, 0), (W_, H_ * .36), (W_ * .52, H_ * .45)], fill=(150, 160, 88))
+    md.polygon([(0, H_ * .48), (W_ * .40, H_ * .42), (W_ * .36, H_), (0, H_)], fill=(104, 140, 62))
+    md.polygon([(W_ * .52, H_ * .45), (W_, H_ * .36), (W_, H_), (W_ * .56, H_)], fill=(138, 156, 80))
+    for k in range(9):  # linhas de plantio
+        yy = H_ * .52 + k * 18
+        md.line([(W_ * .58, yy), (W_ * .96, yy - 30)], fill=(160, 172, 96), width=3)
+    md.line([(0, H_ * .88), (W_, H_ * .74)], fill=(201, 178, 138), width=10)  # estrada
+    rio = [(-20, H_ * .30), (W_ * .22, H_ * .38), (W_ * .42, H_ * .26), (W_ * .66, H_ * .34), (W_ + 20, H_ * .22)]
+    # APP ao longo do rio (faixa)
+    md.line(rio, fill=(56, 189, 248, 90), width=70, joint="curve")
+    md.line(rio, fill=(47, 111, 181), width=12, joint="curve")
+    # Reserva Legal
+    rl = [(W_ * .14, H_ * .46), (W_ * .44, H_ * .44), (W_ * .46, H_ * .80), (W_ * .18, H_ * .84)]
+    md.polygon(rl, fill=(20, 83, 45, 170))
+    hach = Image.new("RGBA", mapa_.size, (0, 0, 0, 0))
+    hd = ImageDraw.Draw(hach)
+    for k in range(-12, 30):  # hachura só dentro da Reserva Legal
+        x0 = W_ * .10 + k * 22
+        hd.line([(x0, H_ * .86), (x0 + 120, H_ * .42)], fill=(74, 222, 128, 110), width=3)
+    msk_rl = Image.new("L", mapa_.size, 0)
+    ImageDraw.Draw(msk_rl).polygon(rl, fill=255)
+    hach.putalpha(Image.composite(hach.split()[3], Image.new("L", mapa_.size, 0), msk_rl))
+    mapa_.alpha_composite(hach)
+    base = mapa_.copy()
+    md2 = ImageDraw.Draw(base, "RGBA")
+    # perímetro georreferenciado com vértices
+    per = [(W_ * .08, H_ * .10), (W_ * .58, H_ * .06), (W_ * .90, H_ * .16), (W_ * .94, H_ * .70),
+           (W_ * .62, H_ * .92), (W_ * .12, H_ * .90)]
+    md2.line(per + [per[0]], fill=(235, 203, 94), width=6)
+    for px, py in per:
+        md2.ellipse([px - 9, py - 9, px + 9, py + 9], fill=WHITE, outline=(235, 203, 94), width=4)
+    md2.line(rl + [rl[0]], fill=(134, 239, 172), width=4)
+    msk = Image.new("L", base.size, 0)
+    ImageDraw.Draw(msk).rounded_rectangle([0, 0, W_, H_], radius=20, fill=255)
+    im.paste(base, (int(x), int(y)), msk)
+    d = ImageDraw.Draw(im, "RGBA")
+    # camadas ligadas (faixa abaixo do mapa)
+    ly = y + mh + 14
+    d.text((x, ly + 2), "Camadas:", font=F("bold", 23), fill=INK)
+    cx = x + d.textlength("Camadas:", font=F("bold", 23)) + 24
+    for c in dados["camadas"]:
+        d.rounded_rectangle([cx, ly + 2, cx + 28, ly + 30], radius=6, fill=GREEN)
+        d.line([(cx + 6, ly + 16), (cx + 12, ly + 23), (cx + 23, ly + 9)], fill=WHITE, width=4)
+        d.rounded_rectangle([cx + 40, ly + 8, cx + 62, ly + 24], radius=4, fill=tuple(c["cor"]))
+        d.text((cx + 72, ly + 1), c["txt"], font=F("med", 23), fill=INK)
+        cx += 72 + d.textlength(c["txt"], font=F("med", 23)) + 34
+    # cartão da área medida
+    cy = y1 - 128
+    d.rounded_rectangle([x, cy, x1, y1], radius=18, fill=WHITE, outline=LINE, width=2)
+    d.rounded_rectangle([x, cy, x + 12, y1], radius=6, fill=(235, 203, 94))
+    d.text((x + 34, cy + 18), dados["titulo"], font=F("bold", 30), fill=INK)
+    d.text((x + 34, cy + 66), dados["info"], font=F("reg", 24), fill=SUB)

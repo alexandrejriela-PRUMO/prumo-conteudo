@@ -1,0 +1,81 @@
+{
+  "pilar": "Geotecnologia",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "GEOTECNOLOGIA",
+      "titulo": "O prazo do geo\nfoi para 2029.\nA venda não espera.",
+      "destaque": ["2029"],
+      "sub": "O decreto adiou a exigência. O cliente que vai vender, dividir ou passar a terra adiante não vai esperar outubro de 2029."
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "Uma data só,\npara qualquer tamanho.",
+      "destaque": ["uma", "data", "só"],
+      "texto": "O Decreto 12.689/2025 acabou com a escala por área. A partir de 21/10/2029, desmembrar, parcelar, remembrar ou transferir imóvel rural exige o georreferenciamento certificado no INCRA.",
+      "fonte": "Decreto 4.449/2002, art. 10 (redação do Decreto 12.689/2025)"
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "Prazo adiado não é\ncampo adiado.",
+      "destaque": ["campo"],
+      "texto": "Medição, assinatura de confrontante, planta, memorial e análise no SIGEF. Nada disso sai em uma semana. E o cliente não marca venda nem partilha pela agenda do INCRA."
+    },
+    {
+      "tipo": "texto",
+      "num": 3,
+      "titulo": "O cartório pode\npedir antes.",
+      "destaque": ["antes"],
+      "texto": "Segundo o IRIB, o registrador continua podendo exigir o georreferenciamento quando a matrícula não descreve o imóvel com segurança. 2029 não é garantia.",
+      "fonte": "IRIB, orientação sobre o Decreto 12.689/2025"
+    },
+    {
+      "tipo": "tela",
+      "titulo": "Quem da carteira\nainda está sem geo?",
+      "destaque": ["sem", "geo"],
+      "modulo": "licencas",
+      "caminho": "Central da propriedade  ›  Licenças e Projetos",
+      "dados": {
+        "contadores": [
+          {"rotulo": "Pendentes", "valor": 5, "cor": "amarelo", "pct": 36},
+          {"rotulo": "Em análise", "valor": 2, "cor": "azul", "pct": 14},
+          {"rotulo": "Certificados", "valor": 7, "cor": "verde", "pct": 50}
+        ],
+        "lista": [
+          {"doc": "Georreferenciamento · Sítio Esperança", "cliente": "23,4 ha  ·  levantamento não iniciado", "prazo": "Pendente", "cor": "amarelo"},
+          {"doc": "Georreferenciamento · Granja Três Irmãos", "cliente": "87,1 ha  ·  enviado ao SIGEF", "prazo": "Em análise", "cor": "azul"},
+          {"doc": "Georreferenciamento · Fazenda Santa Clara", "cliente": "412,6 ha  ·  certificação concluída", "prazo": "Certificado", "cor": "verde"}
+        ]
+      },
+      "texto": "A situação do geo de cada propriedade à vista. Você prioriza antes de o cliente ligar."
+    },
+    {
+      "tipo": "tela",
+      "titulo": "Perímetro, APP e Reserva\nLegal na mesma tela.",
+      "destaque": ["mesma", "tela"],
+      "modulo": "mapa",
+      "caminho": "Central da propriedade  ›  Mapa Interativo",
+      "dados": {
+        "camadas": [
+          {"txt": "Perímetro", "cor": [235, 203, 94]},
+          {"txt": "APP", "cor": [56, 189, 248]},
+          {"txt": "Reserva Legal", "cor": [74, 222, 128]}
+        ],
+        "titulo": "Fazenda Santa Clara · perímetro georreferenciado",
+        "info": "Área medida: 412,6 ha  ·  KMZ importado em 18/12/2026"
+      },
+      "texto": "Sobe o KML ou KMZ do levantamento e confere tudo em cima do mapa da propriedade."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Quantos clientes seus ainda estão sem geo?",
+      "texto": "No Prumo Hub, mapa, projetos e documentos de cada propriedade ficam no mesmo lugar.",
+      "botao": "Agende uma demonstração",
+      "site": "hub.prumo.site"
+    }
+  ],
+  "legenda": "O prazo do georreferenciamento foi para 2029. A venda do seu cliente não espera.\n\nEm outubro de 2025, o Decreto 12.689/2025 mudou o Decreto 4.449/2002: acabou a escala por tamanho de imóvel e ficou uma data só. A partir de 21/10/2029, desmembrar, parcelar, remembrar ou transferir qualquer imóvel rural vai exigir o georreferenciamento certificado no INCRA.\n\nParece folga. Não é. Campo, confrontantes, planta, memorial e análise no SIGEF levam tempo, e o cliente não marca venda nem partilha pelo calendário do INCRA.\n\nE, segundo o IRIB, o cartório continua podendo exigir o georreferenciamento antes, quando a matrícula não descreve o imóvel com segurança.\n\nNo Prumo Hub, cada propriedade tem o perímetro no mapa, com APP e Reserva Legal em camadas, e os projetos e documentos técnicos no mesmo lugar. Fica fácil ver quem da carteira ainda está sem geo e começar agora.\n\nAs telas do carrossel são do sistema, com dados fictícios.\n\nTeste em hub.prumo.site\n\n#georreferenciamento #sigef #consultoriaambiental #engenhariaflorestal #imovelrural #agrimensura"
+}
