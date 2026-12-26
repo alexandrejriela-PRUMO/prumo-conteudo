@@ -1,0 +1,59 @@
+{
+  "tema": "Balanço de fim de ano da carteira: relatórios por cliente, termômetro de regularidade e 4 pontos para conferir antes de janeiro",
+  "pilar": "Escala do escritório",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "linhas": [
+        "O ano fechou.",
+        "E a sua carteira?"
+      ]
+    },
+    {
+      "tipo": "modulo",
+      "modulo": "relatorios",
+      "legenda": [
+        "Um relatório por",
+        "cliente, em PDF."
+      ],
+      "caminho": "Prumo Hub › Relatórios",
+      "titulo": "Relatórios",
+      "icone": "chart",
+      "dur": 150
+    },
+    {
+      "tipo": "modulo",
+      "modulo": "termometro",
+      "legenda": [
+        "Quem está em dia,",
+        "quem precisa de você."
+      ],
+      "caminho": "Central da propriedade › Termômetro",
+      "titulo": "Termômetro de Regularidade",
+      "icone": "gauge",
+      "dur": 130
+    },
+    {
+      "tipo": "lista",
+      "legenda": [
+        "Antes de janeiro,",
+        "confira 4 pontos:"
+      ],
+      "itens": [
+        "Licenças que vencem no 1º semestre",
+        "Condicionantes do 1º trimestre",
+        "Processos parados há meses",
+        "Serviço entregue e não cobrado"
+      ],
+      "dur": 200
+    },
+    {
+      "tipo": "fim",
+      "linhas": [
+        "Comece 2027",
+        "com a carteira na mão."
+      ]
+    }
+  ],
+  "legenda": "O ano fechou. E a sua carteira, como ficou?\n\nDezembro é quando dá para parar e olhar o escritório de cima. Só que, com 30 ou 40 clientes, esse balanço costuma virar uma semana abrindo pasta, planilha e e-mail de cada um.\n\nAntes de janeiro, vale conferir quatro pontos:\n\n1. Licenças que vencem no primeiro semestre. Renovação se pede com antecedência, não no mês do vencimento.\n2. Condicionantes com entrega no primeiro trimestre.\n3. Processos parados há meses, sem resposta do órgão.\n4. Serviço entregue e ainda não cobrado.\n\nNo Prumo Hub, essa conferência sai da base que você já usa no dia a dia. O relatório de cada cliente junta licenças, processos, CAR e alertas num PDF. E o Termômetro de Regularidade mostra quem está em dia e quem precisa de você primeiro.\n\nVocê entra em 2027 sabendo por onde começar.\n\nTeste em hub.prumo.site\n\n#consultoriaambiental #licenciamentoambiental #gestaoambiental #engenhariaflorestal #agronomia"
+}

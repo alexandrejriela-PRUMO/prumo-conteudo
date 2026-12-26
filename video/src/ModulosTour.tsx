@@ -1081,7 +1081,7 @@ const Credito: React.FC = () => {
 type RepRow = {i: string; t: string; warn?: boolean};
 const REPS: {aud: string; head: string; title: string; sub: string; rows: RepRow[]; viz: 'bars' | 'gauge' | 'grid'}[] = [
   {
-    aud: 'Consultor', head: '#B45309', title: 'Sua carteira', sub: 'Gestão · setembro/2026', viz: 'bars',
+    aud: 'Consultor', head: '#B45309', title: 'Sua carteira', sub: 'Gestão · balanço 2026', viz: 'bars',
     rows: [
       {i: 'users', t: '48 clientes ativos'},
       {i: 'cal', t: '12 licenças a vencer'},
